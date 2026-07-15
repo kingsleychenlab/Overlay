@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Datasets & generated artifacts (large; not source)
+data/*.zip
+data/cubicasa5k/
+data/cubicasa5k_repo/
+data/out/
+data/revisions/
+data/yolo/
+data/eval/
+
+# Training runs & weights
+runs/
+backend/models/
+
+# Models
+*.pt
+*.onnx
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS
+.DS_Store

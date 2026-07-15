@@ -1,0 +1,12 @@
+<svg width="480" height="360" xmlns="http://www.w3.org/2000/svg">
+<g id="Wall"><polygon points="10,10 470,10 470,18 10,18 "/></g>
+<g id="Wall"><polygon points="10,342 470,342 470,350 10,350 "/></g>
+<g id="Wall"><polygon points="10,10 18,10 18,350 10,350 "/></g>
+<g id="Wall"><polygon points="462,10 470,10 470,350 462,350 "/></g>
+<g id="Wall"><polygon points="236,18 244,18 244,150 236,150 "/></g>
+<g id="Wall"><polygon points="236,210 244,210 244,342 236,342 "/></g>
+<g class="Space Bedroom "><polygon points="18,18 236,18 236,342 18,342 "/></g>
+<g class="Space LivingRoom "><polygon points="244,18 462,18 462,342 244,342 "/></g>
+<g id="Door"><polygon points="232,150 248,150 248,210 232,210 "/></g>
+<g id="Window"><polygon points="120,10 180,10 180,18 120,18 "/></g>
+</svg>
